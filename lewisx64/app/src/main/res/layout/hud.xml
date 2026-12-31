@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/hud"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+
+    <ImageView
+        android:id="@+id/radar_disk"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:adjustViewBounds="true"
+        android:alpha="0"
+        android:src="@drawable/hud_radar_circle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHeight_percent="0.28"
+        app:layout_constraintStart_toStartOf="@+id/start_hud_v_line"
+        app:layout_constraintTop_toTopOf="@+id/start_hud_h_line"
+        app:layout_constraintVertical_bias="0.02" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/radarHpProgress"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="@+id/radar_disk"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="@+id/radar_disk"
+        app:layout_constraintHeight_percent="0.32"
+        app:layout_constraintStart_toStartOf="@+id/radar_disk"
+        app:layout_constraintTop_toTopOf="@+id/radar_disk"
+        app:lottie_progress="0.2"
+        app:lottie_rawRes="@raw/hud_hp_progress" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/radarArmorProgress"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="@+id/radar_disk"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="@+id/radar_disk"
+        app:layout_constraintHeight_percent="0.32"
+        app:layout_constraintStart_toStartOf="@+id/radar_disk"
+        app:layout_constraintTop_toTopOf="@+id/radar_disk"
+        app:lottie_progress="0.2"
+        app:lottie_rawRes="@raw/hud_armor_progress" />
+
+    <ImageView
+        android:id="@+id/radarWeaponShadow"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:alpha="0"
+        android:scaleType="fitXY"
+        android:src="@drawable/hud_weapon_shadow"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/radar_disk"
+        app:layout_constraintHeight_percent="0.0657"
+        app:layout_constraintStart_toStartOf="@+id/radar_disk"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.35"
+        app:layout_constraintWidth_percent="0.0541" />
+
+    <ImageView
+        android:id="@+id/radarCartridgesBg"
+        android:layout_width="@dimen/_32sdp"
+        android:layout_height="@dimen/_10sdp"
+        android:scaleType="fitXY"
+        android:src="@drawable/hud_cartridges_bg"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/radarHpProgress"
+        app:layout_constraintEnd_toEndOf="@+id/radarArmorProgress"
+        app:layout_constraintStart_toStartOf="@+id/radarHpProgress" />
+
+    <ImageView
+        android:id="@+id/radarCartridgesIc"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@drawable/hud_cartridges_ic"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/radarCartridgesBg"
+        app:layout_constraintEnd_toEndOf="@+id/radarCartridgesBg"
+        app:layout_constraintHeight_percent="0.0194"
+        app:layout_constraintHorizontal_bias="0.15"
+        app:layout_constraintStart_toStartOf="@+id/radarCartridgesBg"
+        app:layout_constraintTop_toTopOf="@+id/radarCartridgesBg"
+        app:layout_constraintWidth_percent="0.0072" />
+
+    <TextView
+        android:id="@+id/radarCartridgesCount"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/akrobat_extra_bold"
+        android:gravity="center"
+        android:text="14 / 4664"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_6sdp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/radarCartridgesBg"
+        app:layout_constraintEnd_toEndOf="@+id/radarCartridgesBg"
+        app:layout_constraintStart_toEndOf="@+id/radarCartridgesIc"
+        app:layout_constraintTop_toTopOf="@+id/radarCartridgesBg"
+        app:layout_constraintWidth_percent="0.0427" />
+
+    <ImageView
+        android:id="@+id/radarWeapon"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@drawable/weapon_0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/radar_disk"
+        app:layout_constraintHeight_percent="0.1"
+        app:layout_constraintStart_toStartOf="@+id/radar_disk"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.38"
+        app:layout_constraintWidth_percent="0.0661" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/stars_container"
+        android:layout_width="66dp"
+        android:layout_height="138dp"
+        android:translationX="@dimen/_6sdp"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@+id/radarArmorProgress"
+        app:layout_constraintEnd_toEndOf="@+id/radarArmorProgress"
+        app:layout_constraintHeight_percent="0.26"
+        app:layout_constraintStart_toEndOf="@+id/radarArmorProgress"
+        app:layout_constraintTop_toTopOf="@+id/radarArmorProgress"
+        app:layout_constraintVertical_bias="0.7"
+        app:layout_constraintWidth_percent="0.04">
+
+        <ImageView
+            android:id="@+id/star_6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:src="@drawable/hud_star_opacity"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.1447"
+            app:layout_constraintHorizontal_bias="0.2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/star_5"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/hud_star_opacity"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.1447"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.2" />
+
+        <ImageView
+            android:id="@+id/star_4"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/hud_star_opacity"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.1447"
+            app:layout_constraintHorizontal_bias="0.62"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.4" />
+
+        <ImageView
+            android:id="@+id/star_3"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/hud_star_opacity"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.1447"
+            app:layout_constraintHorizontal_bias="0.62"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.61" />
+
+        <ImageView
+            android:id="@+id/star_2"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/hud_star_opacity"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.1447"
+            app:layout_constraintHorizontal_bias="0.45"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.82" />
+
+        <ImageView
+            android:id="@+id/star_1"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/hud_star_yellow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintHeight_percent="0.1447"
+            app:layout_constraintStart_toStartOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/input_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:visibility="gone"
+        app:layout_constraintHeight_percent="0.0618">
+
+        <Button
+            android:id="@+id/chat_type_btn"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="@dimen/_4sdp"
+            android:background="@drawable/hud_chat_type"
+            android:fontFamily="@font/bebas_neue_pro_semi_exp_bold"
+            android:text="Департамент"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_6sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/chat_input"
+            app:layout_constraintHeight_percent="1"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/chat_input"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="@dimen/_4sdp"
+            android:background="@drawable/hud_input_bg"
+            android:fontFamily="@font/bebas_neue_pro_semi_exp_bold"
+            android:hint="Введите текст"
+            android:imeOptions="flagNoExtractUi|flagNoFullscreen|actionDone"
+            android:maxLines="1"
+            android:paddingStart="@dimen/_6sdp"
+            android:singleLine="true"
+            android:textColor="@color/white"
+            android:textColorHint="#c9c9c9"
+            android:textSize="@dimen/_6sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/history_next"
+            app:layout_constraintHeight_percent="1"
+            app:layout_constraintHorizontal_weight="3"
+            app:layout_constraintStart_toEndOf="@+id/chat_type_btn"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/history_next"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="@dimen/_2sdp"
+            android:adjustViewBounds="true"
+            android:background="@drawable/hud_chat_arrow_bg"
+            android:src="@drawable/hud_chat_arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/history_previous"
+            app:layout_constraintHeight_percent="1"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@+id/chat_input"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.075" />
+
+        <ImageButton
+            android:id="@+id/history_previous"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="@dimen/_4sdp"
+            android:adjustViewBounds="true"
+            android:background="@drawable/hud_chat_arrow_bg"
+            android:rotation="180"
+            android:src="@drawable/hud_chat_arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/send_message_button"
+            app:layout_constraintHeight_percent="1"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@+id/history_next"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.075" />
+
+        <ImageButton
+            android:id="@+id/send_message_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:adjustViewBounds="true"
+            android:background="@drawable/hud_chat_send_message_bg"
+            android:src="@drawable/hud_chat_send_icon"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="1"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@+id/history_previous"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.075" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/menu_btn"
+        android:layout_width="@dimen/_28sdp"
+        android:layout_height="@dimen/_28sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:background="@drawable/ic_osv"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:src="@drawable/hud_menu_icon"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.55" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/shop_btn"
+        android:layout_width="@dimen/_28sdp"
+        android:layout_height="@dimen/_28sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginEnd="@dimen/_5sdp"
+        android:background="@drawable/ic_osv"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toStartOf="@+id/menu_btn"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="7dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="9dp"
+            android:layout_marginBottom="9dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/hud_quest_icon"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.55" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/money_container"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_6sdp"
+        android:background="@drawable/hud_health_progress"
+        android:minWidth="@dimen/_60sdp"
+        app:layout_constraintEnd_toEndOf="@+id/menu_btn"
+        app:layout_constraintHeight_percent="0.0611"
+        app:layout_constraintTop_toBottomOf="@+id/menu_btn">
+
+        <TextView
+            android:id="@+id/money_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_1sdp"
+            android:fontFamily="@font/akrobat_bold"
+            android:text="0"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_9sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/money_count_icon"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/money_count_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/akrobat_bold"
+            android:text="₽"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_9sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/money_count"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/money_plus_container"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:minWidth="@dimen/_32sdp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="@+id/money_container"
+        app:layout_constraintHeight_percent="0.037"
+        app:layout_constraintTop_toBottomOf="@+id/money_container">
+
+        <TextView
+            android:id="@+id/money_plus_count"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="@dimen/_5sdp"
+            android:background="@drawable/hud_plus_bg"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:gravity="center"
+            android:paddingStart="@dimen/_4sdp"
+            android:paddingEnd="@dimen/_6sdp"
+            android:text="13.900 ₽"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_6sdp"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <ImageView
+            android:id="@+id/money_plus_bg"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/hud_plus_icon_bg"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.75"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/money_plus_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:text="+"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_9sdp"
+            app:layout_constraintBottom_toBottomOf="@+id/money_plus_bg"
+            app:layout_constraintEnd_toEndOf="@+id/money_plus_bg"
+            app:layout_constraintStart_toStartOf="@+id/money_plus_bg"
+            app:layout_constraintTop_toTopOf="@+id/money_plus_bg" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@+id/server_logo"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/_5sdp"
+        android:alpha="0.85"
+        android:src="@drawable/ic_launcher"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHeight_percent="0.1015"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_percent="0.0475" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/gameLogo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_6sdp"
+        android:alpha="0.85"
+        app:layout_constraintBottom_toBottomOf="@+id/server_logo"
+        app:layout_constraintStart_toEndOf="@+id/server_logo"
+        app:layout_constraintTop_toTopOf="@+id/server_logo">
+
+        <TextView
+            android:id="@+id/id_and_nick"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:text="ID 67 : Samir Kuchmezov"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_7sdp"
+            app:layout_constraintBottom_toTopOf="@+id/hud_timer_container"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/hud_timer_container"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_9sdp"
+            android:orientation="horizontal"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/id_and_nick">
+
+            <ImageView
+                android:id="@+id/clock_icon"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:adjustViewBounds="true"
+                android:scaleX="0.75"
+                android:scaleY="0.75"
+                android:src="@drawable/hud_timer_icon"
+                app:layout_constraintBottom_toBottomOf="@+id/date_time"
+                app:layout_constraintEnd_toStartOf="@+id/date_time" />
+
+            <TextView
+                android:id="@+id/date_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:text="01.03.25 11:52"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_7sdp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/clock_icon"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@+id/gps_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="@+id/radarHpProgress"
+        app:layout_constraintTop_toBottomOf="@+id/radarHpProgress">
+
+        <ImageView
+            android:layout_width="@dimen/_5sdp"
+            android:layout_height="@dimen/_6sdp"
+            android:src="@drawable/hud_geo_ic" />
+
+        <TextView
+            android:id="@+id/gps_meters_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_2sdp"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:text="641 м"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_8sdp" />
+    </LinearLayout>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/start_hud_v_line"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.025" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/start_hud_h_line"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.032" />
+
+    <ImageView
+        android:id="@+id/ic_present"
+        android:layout_width="160dp"
+        android:layout_height="48dp"
+        android:alpha="0.85"
+        android:src="@drawable/ic_drop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.08"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.248"
+        app:layout_constraintWidth_percent="0.08" />
+
+    <ImageView
+        android:id="@+id/hud_passenger_btn"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="38dp"
+        android:layout_marginEnd="84dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/widgetgetin" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

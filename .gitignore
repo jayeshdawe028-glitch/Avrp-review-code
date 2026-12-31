@@ -1,0 +1,5 @@
+*.img
+*.obb
+*.7z
+*.zip
+cache/

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:tools="http://schemas.android.com/tools"
+    android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ImageView
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/game_loading_screen" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:layout_editor_absoluteX="27dp"
+        tools:layout_editor_absoluteY="673dp" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/gameLoader" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="@id/start_h_line" app:layout_constraintDimensionRatio="1:1" app:layout_constraintEnd_toEndOf="@id/end_v_line" app:layout_constraintHeight_percent="0.05" app:lottie_autoPlay="true" app:lottie_loop="true" app:lottie_rawRes="@raw/loader_screen_progress" />
+    <TextView android:textSize="@dimen/_12sdp" android:textColor="#ffffffff" android:id="@id/gameStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:fontFamily="@font/akrobat_bold" android:layout_marginEnd="@dimen/_3sdp" android:letterSpacing="0.17" app:layout_constraintEnd_toStartOf="@id/gameLoader" app:layout_constraintTop_toTopOf="@id/gameLoader" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/start_v_line" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintGuide_percent="0.03" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/start_h_line" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintGuide_percent="0.95" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/end_v_line" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintGuide_percent="0.9619" />
+</androidx.constraintlayout.widget.ConstraintLayout>

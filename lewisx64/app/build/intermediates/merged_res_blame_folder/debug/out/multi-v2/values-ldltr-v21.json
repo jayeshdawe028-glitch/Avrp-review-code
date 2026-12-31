@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.multirium.mobile.app-mergeDebugResources-44:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\samir\\.gradle\\caches\\8.9\\transforms\\68507ff1d95dae6cb196d3d0ccde217b\\transformed\\appcompat-1.6.1\\res\\values-ldltr-v21\\values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}

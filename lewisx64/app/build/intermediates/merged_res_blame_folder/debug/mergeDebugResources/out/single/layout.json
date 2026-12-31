@@ -1,0 +1,186 @@
+[
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\settings_group_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\settings_group_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\settings_category_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\settings_category_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\grozny.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\grozny.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\dialog_style_input.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\dialog_style_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\create_character_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\create_character_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\settings_menu_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\settings_menu_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\game_load_screen.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\game_load_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\main_menu_conteiner.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\main_menu_conteiner.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\launcher_home_news_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\launcher_home_news_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\spawn_selection_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\spawn_selection_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\samp_keyboard_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\samp_keyboard_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\dialog_style_list_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\dialog_style_list_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\dialog_style_tablist.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\dialog_style_tablist.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\keyboard_command_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\keyboard_command_item.xml"
+    },
+    {
+        "merged": "com.multirium.mobile.app-mergeDebugResources-62:/layout/launcher_main.xml",
+        "source": "com.multirium.mobile.app-main-65:/layout/launcher_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\menu_map_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\menu_map_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\launcher_download.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\launcher_download.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\hud.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\hud.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\new_menu_pause_action_button_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\new_menu_pause_action_button_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\spawn_selector.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\spawn_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\launcher_container.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\launcher_container.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\dialog_style_list.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\dialog_style_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\dialog_msgbox.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\dialog_msgbox.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\launcher_servers.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\launcher_servers.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\authorization_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\authorization_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\chatline.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\chatline.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\chat.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\spawn_selection_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\spawn_selection_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\launcher_main.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\launcher_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\main_render_screen.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\main_render_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\web_ui.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\web_ui.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\br_registration_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\br_registration_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\control_settings_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\control_settings_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\speedometer_fragment.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\speedometer_fragment.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\reg_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\reg_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\settings_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\settings_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\ic_gui.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\ic_gui.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\launcher_servers_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\launcher_servers_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\settings_menu_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\settings_menu_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\overlay_slot_delete_confirm.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\overlay_slot_delete_confirm.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\spawn_selector_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\spawn_selector_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\launcher_main_old.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\launcher_main_old.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\main_menu_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\main_menu_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\dialog_style_tablist_item.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\dialog_style_tablist_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\login_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\login_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-mergeDebugResources-62:\\layout\\main_menu_layout.xml",
+        "source": "C:\\Users\\samir\\.gradle\\daemon\\9.4.1\\com.multirium.mobile.app-main-65:\\layout\\main_menu_layout.xml"
+    }
+]

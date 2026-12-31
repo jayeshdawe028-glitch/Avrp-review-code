@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\lewisx64\app\.cxx\Debug\3k2tv6a1\armeabi-v7a'
+ninja: no work to do.

@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/loading_backround"
+    android:hardwareAccelerated="true"
+    android:layerType="hardware">
+
+    <TextView
+        android:id="@+id/spawn_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_6sdp"
+        android:fontFamily="@font/din_pro_bold"
+        android:text="ВЫБЕРИТЕ СПАВН"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_17sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/spawn_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:layout_marginEnd="@dimen/_5sdp"
+        android:src="@drawable/spawn_icon"
+        android:layerType="hardware"
+        app:layout_constraintBottom_toBottomOf="@+id/spawn_title"
+        app:layout_constraintEnd_toStartOf="@+id/spawn_title"
+        app:layout_constraintTop_toTopOf="@+id/spawn_title" />
+
+    <Button
+        android:id="@+id/spawn_btn"
+        android:layout_width="@dimen/_208sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_marginTop="@dimen/_12sdp"
+        android:backgroundTint="#1C9AFF78"
+        android:shadowColor="@color/white"
+        android:shadowDx="1"
+        android:shadowRadius="1"
+        android:text="Продолжить"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_10sdp"
+        app:layout_constraintEnd_toEndOf="@+id/constraintLayout3"
+        app:layout_constraintStart_toStartOf="@+id/constraintLayout3"
+        app:layout_constraintTop_toBottomOf="@+id/constraintLayout3" />
+
+    <ImageView
+        android:id="@+id/gerb_bg"
+        android:layout_width="@dimen/_188sdp"
+        android:layout_height="@dimen/_270sdp"
+        android:src="@drawable/back_gerb"
+        android:layerType="hardware"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hardwareAccelerated="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/vokzal_btn"
+            android:layout_width="@dimen/_100sdp"
+            android:layout_height="@dimen/_100sdp"
+            android:layout_weight="1"
+            android:src="@drawable/spawn_back"
+            android:scaleType="fitCenter"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/org_btn"
+            android:layout_width="@dimen/_100sdp"
+            android:layout_height="@dimen/_100sdp"
+            android:layout_marginStart="@dimen/_14sdp"
+            android:layout_weight="1"
+            android:src="@drawable/spawn_back"
+            android:scaleType="fitCenter"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/vokzal_btn"
+            app:layout_constraintStart_toEndOf="@+id/vokzal_btn"
+            app:layout_constraintTop_toTopOf="@+id/vokzal_btn" />
+
+        <ImageView
+            android:id="@+id/home_btn"
+            android:layout_width="@dimen/_100sdp"
+            android:layout_height="@dimen/_100sdp"
+            android:layout_marginStart="@dimen/_14sdp"
+            android:layout_weight="1"
+            android:src="@drawable/spawn_back"
+            android:scaleType="fitCenter"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/org_btn"
+            app:layout_constraintStart_toEndOf="@+id/org_btn"
+            app:layout_constraintTop_toTopOf="@+id/org_btn" />
+
+        <ImageView
+            android:id="@+id/family_home_btn"
+            android:layout_width="@dimen/_100sdp"
+            android:layout_height="@dimen/_100sdp"
+            android:layout_marginStart="@dimen/_14sdp"
+            android:layout_weight="1"
+            android:src="@drawable/spawn_back"
+            android:scaleType="fitCenter"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/home_btn"
+            app:layout_constraintStart_toEndOf="@+id/home_btn"
+            app:layout_constraintTop_toTopOf="@+id/home_btn" />
+
+        <ImageView
+            android:id="@+id/pos_btn"
+            android:layout_width="@dimen/_100sdp"
+            android:layout_height="@dimen/_100sdp"
+            android:layout_marginStart="@dimen/_14sdp"
+            android:layout_weight="1"
+            android:src="@drawable/spawn_back"
+            android:scaleType="fitCenter"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/family_home_btn"
+            app:layout_constraintStart_toEndOf="@+id/family_home_btn"
+            app:layout_constraintTop_toTopOf="@+id/family_home_btn" />
+
+        <!-- Иконки спавнов -->
+        <ImageView
+            android:id="@+id/vokal_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_12sdp"
+            android:src="@drawable/vokzal_spawn_icon"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/vokzal_btn"
+            app:layout_constraintEnd_toEndOf="@+id/vokzal_btn"
+            app:layout_constraintStart_toStartOf="@+id/vokzal_btn"
+            app:layout_constraintTop_toTopOf="@+id/vokzal_btn" />
+
+        <TextView
+            android:id="@+id/vokzal_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/din_pro_bold"
+            android:text="Вокзал"
+            android:textSize="@dimen/_9sdp"
+            android:textColor="@color/white"
+            android:shadowColor="#000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2"
+            app:layout_constraintEnd_toEndOf="@+id/vokal_icon"
+            app:layout_constraintStart_toStartOf="@+id/vokal_icon"
+            app:layout_constraintTop_toBottomOf="@+id/vokal_icon" />
+
+        <ImageView
+            android:id="@+id/org_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_12sdp"
+            android:src="@drawable/org_spawn_icon"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/org_btn"
+            app:layout_constraintEnd_toEndOf="@+id/org_btn"
+            app:layout_constraintStart_toStartOf="@+id/org_btn"
+            app:layout_constraintTop_toTopOf="@+id/org_btn" />
+
+        <TextView
+            android:id="@+id/org_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/din_pro_bold"
+            android:text="Организация"
+            android:textSize="@dimen/_9sdp"
+            android:textColor="@color/white"
+            android:shadowColor="#000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2"
+            app:layout_constraintEnd_toEndOf="@+id/org_icon"
+            app:layout_constraintStart_toStartOf="@+id/org_icon"
+            app:layout_constraintTop_toBottomOf="@+id/org_icon" />
+
+        <ImageView
+            android:id="@+id/home_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_12sdp"
+            android:src="@drawable/home_spawn_icon"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/home_btn"
+            app:layout_constraintEnd_toEndOf="@+id/home_btn"
+            app:layout_constraintStart_toStartOf="@+id/home_btn"
+            app:layout_constraintTop_toTopOf="@+id/home_btn" />
+
+        <TextView
+            android:id="@+id/home_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/din_pro_bold"
+            android:text="Личный дом"
+            android:textSize="@dimen/_9sdp"
+            android:textColor="@color/white"
+            android:shadowColor="#000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2"
+            app:layout_constraintEnd_toEndOf="@+id/home_icon"
+            app:layout_constraintStart_toStartOf="@+id/home_icon"
+            app:layout_constraintTop_toBottomOf="@+id/home_icon" />
+
+        <ImageView
+            android:id="@+id/family_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_12sdp"
+            android:src="@drawable/home_spawn_icon"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/family_home_btn"
+            app:layout_constraintEnd_toEndOf="@+id/family_home_btn"
+            app:layout_constraintStart_toStartOf="@+id/family_home_btn"
+            app:layout_constraintTop_toTopOf="@+id/family_home_btn" />
+
+        <TextView
+            android:id="@+id/family_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/din_pro_bold"
+            android:text="Дом семьи"
+            android:textSize="@dimen/_9sdp"
+            android:textColor="@color/white"
+            android:shadowColor="#000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2"
+            app:layout_constraintEnd_toEndOf="@+id/family_icon"
+            app:layout_constraintStart_toStartOf="@+id/family_icon"
+            app:layout_constraintTop_toBottomOf="@+id/family_icon" />
+
+        <ImageView
+            android:id="@+id/pos_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_12sdp"
+            android:src="@drawable/pos_spawn_icon"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/pos_btn"
+            app:layout_constraintEnd_toEndOf="@+id/pos_btn"
+            app:layout_constraintStart_toStartOf="@+id/pos_btn"
+            app:layout_constraintTop_toTopOf="@+id/pos_btn" />
+
+        <TextView
+            android:id="@+id/pos_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/din_pro_bold"
+            android:text="Место выхода"
+            android:textSize="@dimen/_9sdp"
+            android:textColor="@color/white"
+            android:shadowColor="#000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2"
+            app:layout_constraintEnd_toEndOf="@+id/pos_icon"
+            app:layout_constraintStart_toStartOf="@+id/pos_icon"
+            app:layout_constraintTop_toBottomOf="@+id/pos_icon" />
+
+        <!-- Замки для заблокированных спавнов -->
+        <ImageView
+            android:id="@+id/vokzak_lock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:visibility="gone"
+            android:src="@drawable/lock_spawn_icon"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/vokzal_btn"
+            app:layout_constraintEnd_toEndOf="@+id/vokzal_btn"
+            app:layout_constraintStart_toStartOf="@+id/vokzal_btn"
+            app:layout_constraintTop_toTopOf="@+id/vokzal_btn" />
+
+        <ImageView
+            android:id="@+id/org_lock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:visibility="gone"
+            android:src="@drawable/lock_spawn_icon"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/org_btn"
+            app:layout_constraintEnd_toEndOf="@+id/org_btn"
+            app:layout_constraintStart_toStartOf="@+id/org_btn"
+            app:layout_constraintTop_toTopOf="@+id/org_btn" />
+
+        <ImageView
+            android:id="@+id/home_lock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:visibility="gone"
+            android:src="@drawable/lock_spawn_icon"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/home_btn"
+            app:layout_constraintEnd_toEndOf="@+id/home_btn"
+            app:layout_constraintStart_toStartOf="@+id/home_btn"
+            app:layout_constraintTop_toTopOf="@+id/home_btn" />
+
+        <ImageView
+            android:id="@+id/family_home_lock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:visibility="gone"
+            android:src="@drawable/lock_spawn_icon"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/family_home_btn"
+            app:layout_constraintEnd_toEndOf="@+id/family_home_btn"
+            app:layout_constraintStart_toStartOf="@+id/family_home_btn"
+            app:layout_constraintTop_toTopOf="@+id/family_home_btn" />
+
+        <ImageView
+            android:id="@+id/pos_lock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:visibility="gone"
+            android:src="@drawable/lock_spawn_icon"
+            android:layerType="hardware"
+            app:layout_constraintBottom_toBottomOf="@+id/pos_btn"
+            app:layout_constraintEnd_toEndOf="@+id/pos_btn"
+            app:layout_constraintStart_toStartOf="@+id/pos_btn"
+            app:layout_constraintTop_toTopOf="@+id/pos_btn" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

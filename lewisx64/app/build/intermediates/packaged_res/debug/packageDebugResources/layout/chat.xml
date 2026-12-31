@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/chatMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+     <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/chat_box"
+        android:layout_width="@dimen/_380sdp"
+         android:clickable="true"
+         android:focusable="true"
+         android:focusableInTouchMode="true"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_133sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+         <com.multirium.mobile.gui.util.FadingEdgeLayout
+             android:id="@+id/chat_fade_box"
+             android:layout_width="match_parent"
+             android:layout_height="@dimen/_73sdp"
+             android:visibility="visible"
+             app:fel_edge="top"
+             app:fel_size_top="40dp"
+             app:layout_constraintStart_toStartOf="parent"
+             app:layout_constraintTop_toTopOf="parent">
+
+             <androidx.recyclerview.widget.RecyclerView
+                 android:id="@+id/chat_recycler"
+                 android:layout_width="match_parent"
+                 android:layout_height="@dimen/_73sdp"
+                 android:scrollbarSize="@dimen/_6sdp"
+                 android:scrollbarStyle="insideInset"
+                 android:scrollbarThumbVertical="@drawable/chat_scroll_front"
+                 android:scrollbarTrackVertical="@drawable/chat_scroll_back"
+                 android:scrollbars="none"
+                 android:visibility="visible"
+                 app:layout_constraintStart_toStartOf="parent"
+                 app:layout_constraintTop_toTopOf="parent"
+                 app:recyclerview_fling_animation_size="0.1"
+                 app:recyclerview_overscroll_animation_size="0.1"
+                 app:stackFromEnd="true">
+
+             </androidx.recyclerview.widget.RecyclerView>
+         </com.multirium.mobile.gui.util.FadingEdgeLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/chat_input_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_3sdp"
+            app:layout_constraintEnd_toEndOf="@+id/chat_fade_box"
+            app:layout_constraintStart_toStartOf="@+id/chat_fade_box"
+            app:layout_constraintTop_toBottomOf="@+id/chat_fade_box">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/chat_up_butt"
+                android:layout_width="45dp"
+                android:layout_height="@dimen/_25sdp"
+                android:layout_marginStart="309dp"
+                android:layout_marginEnd="40dp"
+                android:background="@drawable/chat_input"
+                android:foreground="?android:attr/selectableItemBackgroundBorderless"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="match_parent"
+                    android:rotation="90"
+                    android:src="@drawable/arrow_back"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/chat_down_butt"
+                android:layout_width="45dp"
+                android:layout_height="@dimen/_25sdp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/chat_input"
+                android:foreground="?android:attr/selectableItemBackgroundBorderless"
+                app:layout_constraintStart_toEndOf="@+id/chat_up_butt"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="match_parent"
+                    android:rotation="-90"
+                    android:src="@drawable/arrow_back"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <EditText
+                android:id="@+id/chat_input"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_24sdp"
+                android:layout_marginEnd="@dimen/_135sdp"
+                android:autofillHints="no"
+                android:background="@drawable/chat_input"
+                android:completionThreshold="2"
+                android:fontFamily="@font/visby_round_cf_extra_bold"
+                android:hint="Ваше сообщение..."
+                android:imeOptions="flagNoExtractUi|actionSend"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:paddingLeft="@dimen/_3sdp"
+                android:singleLine="true"
+                android:textColor="@color/white"
+                android:textColorHint="#43FFFFFF"
+                android:textCursorDrawable="@drawable/text_cursor"
+                android:textIsSelectable="true"
+
+                android:textSize="@dimen/_11sdp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@+id/hide_chat"
+        android:layout_width="16dp"
+        android:layout_height="19dp"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:layout_marginEnd="@dimen/_100sdp"
+        android:clickable="true"
+        android:foreground="?android:attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/chat_hide"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="TouchTargetSizeCheck" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
